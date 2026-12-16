@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#070719" />
+  <title data-i18n="meta.title">Madhawa Polkotuwa – Embedded Systems Engineer</title>
+  <meta name="description" data-i18n-attr="content:meta.desc"
+    content="Madhawa Polkotuwa is an embedded systems engineer in Japan: C/C++ firmware for dsPIC33CH, STM32 and ESP32, real-time signal processing, and Edge AI on microcontrollers." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Madhawa Polkotuwa – Embedded Systems Engineer" />
+  <meta property="og:description"
+    content="Firmware, real-time signal processing and Edge AI on microcontrollers for industrial, automotive and IoT systems." />
+  <meta property="og:url" content="https://madhawapolkotuwa.github.io/" />
+  <meta property="og:image" content="https://madhawapolkotuwa.github.io/assets/img/logo.png" />
+  <link rel="canonical" href="https://madhawapolkotuwa.github.io/" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="assets/js/translations.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/signal-chain.js" defer></script>
+  <script src="assets/js/reel.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
+</head>
+
+<body>
+  <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img src="assets/img/logo.png" width="40" height="40" alt="MP Coding" />
+        <span class="brand-text">
+          <span class="brand-name">Madhawa Polkotuwa</span>
+          <span class="brand-role" data-i18n="brand.role">Embedded Systems Engineer</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Sections" data-i18n-attr="aria-label:a11y.nav">
+        <a href="#expertise" data-i18n="nav.expertise">Expertise</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#open" data-i18n="nav.open">Open source</a>
+        <a href="#links" data-i18n="nav.links">Links</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:a11y.lang">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== Hero ===================== -->
+    <div class="container hero" id="top">
+      <div class="hero-main">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Embedded systems · Firmware · Signal processing · Edge AI</p>
+        <h1>
+          <span data-i18n="hero.h1a">Machines that</span>
+          <span data-i18n="hero.h1b">find what hides</span>
+          <span data-i18n="hero.h1c">in the signal.</span>
+        </h1>
+        <div class="intro">
+          <p data-i18n="hero.p1">I’m an embedded systems engineer in Japan with 7+ years across industrial machinery,
+            automotive and IoT. I write C and C++ firmware for microcontrollers such as the dsPIC33CH, STM32, SH7, and
+            ESP32, design real-time signal processing, and build the software that connects a sensor to the people
+            operating the machine.</p>
+          <p data-i18n="hero.p2">Currently adding an Edge AI layer on the STM32N6 (Cortex-M55) to a food-inspection
+            metal detector, to classify contaminants better and reduce false rejects.</p>
+        </div>
+
+        <ul class="profile-links" aria-label="Profiles" data-i18n-attr="aria-label:a11y.profiles">
+          <li>
+            <a class="plink plink-gh" href="https://github.com/madhawapolkotuwa" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github" /></svg>
+              <span><b>GitHub</b><small data-i18n="links.gh.sub">Code and tutorials</small></span>
+            </a>
+          </li>
+          <li>
+            <a class="plink plink-yt" href="https://www.youtube.com/@MP-Coding" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-youtube" /></svg>
+              <span><b>YouTube</b><small data-i18n="links.yt.sub">Video tutorials</small></span>
+            </a>
+          </li>
+          <li>
+            <a class="plink plink-md" href="https://medium.com/@madhawapolkotuwa" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-medium" /></svg>
+              <span><b>Medium</b><small data-i18n="links.md.sub">Technical articles</small></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Animated summary (decorative; the same facts are in the page below) -->
+      <aside class="reel" aria-label="Animated summary of my skills and projects"
+        data-i18n-attr="aria-label:a11y.reel">
+        <div class="rl-stage" aria-hidden="true">
+
+          <div class="rl-sc rl-on" data-d="8">
+            <p class="rl-h rl-big rl-a" style="--dl:.15s">Madhawa Polkotuwa</p>
+            <p class="rl-s rl-a" style="--dl:.7s" data-i18n="reel.s1.sub">Embedded systems engineer in Japan, 7+ years
+            </p>
+            <ul class="rl-list">
+              <li class="rl-a" style="--dl:1.5s" data-i18n="reel.s1.a">Embedded firmware</li>
+              <li class="rl-a" style="--dl:2.2s" data-i18n="reel.s1.b">Real-time signal processing</li>
+              <li class="rl-a" style="--dl:2.9s" data-i18n="reel.s1.c">Edge AI on MCUs</li>
+            </ul>
+          </div>
+
+          <div class="rl-sc" data-d="14">
+            <p class="rl-h rl-a" style="--dl:.1s" data-i18n="reel.s2.h">Noisy signal in, clean signal out</p>
+            <canvas class="rl-cv"></canvas>
+            <div class="rl-flow rl-a" style="--dl:.5s">
+              <span class="rl-chip">ADC</span><span class="rl-chip">CIC</span><span class="rl-chip">FIR</span><span
+                class="rl-chip" data-i18n="reel.s2.phase">Phase</span>
+            </div>
+            <p class="rl-s rl-a" style="--dl:.8s" data-i18n="reel.s2.sub">Real-time CIC and FIR filtering in dsPIC33CH
+              firmware</p>
+          </div>
+
+          <div class="rl-sc" data-d="11">
+            <p class="rl-h rl-a" style="--dl:.1s" data-i18n="reel.s3.h">24-channel SQUID metal detector</p>
+            <div class="rl-ch rl-a" style="--dl:.4s"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i
+                style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i
+                style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i
+                style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i
+                style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i
+                style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i
+                style="--i:23"></i></div>
+            <div class="rl-stats rl-a" style="--dl:.8s">
+              <div><b class="rl-num"><span data-count="24">0</span></b><span data-i18n="reel.s3.ch">channels</span>
+              </div>
+              <div><b class="rl-num"><span data-count="8">0</span></b><span data-i18n="reel.s3.bias">sensors
+                  auto-biased</span></div>
+            </div>
+            <p class="rl-s rl-a" style="--dl:1.4s" data-i18n="reel.s3.sub">First model at Battery Japan 2023. Co-author of the EASSE 2025 paper, Taiwan</p>
+          </div>
+
+          <div class="rl-sc" data-d="10">
+            <p class="rl-h rl-a" style="--dl:.1s" data-i18n="reel.s4.h">Edge AI on an STM32N6</p>
+            <p class="rl-s rl-a" style="--dl:.4s" data-i18n="reel.s4.sub">Aiming for fewer false rejects in a
+              food-inspection metal detector</p>
+            <div class="rl-rows">
+              <div class="rl-lblrow rl-a" style="--dl:.7s" data-i18n="reel.s4.a">Detector alone</div>
+              <div class="rl-lane"><i class="rl-p" style="--dl:0.90s"></i><i class="rl-p rl-bad"
+                  style="--dl:1.12s"></i><i class="rl-p" style="--dl:1.34s"></i><i class="rl-p"
+                  style="--dl:1.56s"></i><i class="rl-p rl-bad" style="--dl:1.78s"></i><i class="rl-p"
+                  style="--dl:2.00s"></i><i class="rl-p rl-bad" style="--dl:2.22s"></i><i class="rl-p"
+                  style="--dl:2.44s"></i></div>
+              <div class="rl-lblrow rl-a" style="--dl:3.2s" data-i18n="reel.s4.b">Detector plus Edge AI</div>
+              <div class="rl-lane"><i class="rl-p" style="--dl:3.40s"></i><i class="rl-p" style="--dl:3.62s"></i><i
+                  class="rl-p" style="--dl:3.84s"></i><i class="rl-p" style="--dl:4.06s"></i><i class="rl-p rl-bad"
+                  style="--dl:4.28s"></i><i class="rl-p" style="--dl:4.50s"></i><i class="rl-p"
+                  style="--dl:4.72s"></i><i class="rl-p" style="--dl:4.94s"></i></div>
+            </div>
+            <p class="rl-key rl-a" style="--dl:1s"><i></i><span data-i18n="reel.s4.key">Flagged for rejection</span></p>
+          </div>
+
+          <div class="rl-sc" data-d="10">
+            <p class="rl-h rl-a" style="--dl:.1s" data-i18n="reel.s5.h">Automotive Bluetooth on QNX</p>
+            <p class="rl-s rl-a" style="--dl:.4s" data-i18n="reel.s5.sub">Mazda HFT hands-free unit, firmware update for a chip change</p>
+            <ul class="rl-chk">
+              <li style="--dl:1s" data-i18n="reel.s5.a">Obsolete chip replaced: BC41B143A06 → CSR8311A12</li>
+              <li style="--dl:2.4s" data-i18n="reel.s5.b">Bluetooth 4.2 support, reusing existing design assets</li>
+              <li style="--dl:3.8s" data-i18n="reel.s5.c">Modified, debugged and tested on QNX RTOS and SH7760</li>
+              <li style="--dl:5.2s" data-i18n="reel.s5.d">Following the Automotive SPICE process</li>
+            </ul>
+          </div>
+
+          <div class="rl-sc" data-d="10">
+            <p class="rl-h rl-a" style="--dl:.1s" data-i18n="reel.s6.h">8-channel signal processor</p>
+            <div class="rl-bars rl-a" style="--dl:.4s"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="rl-s rl-a" style="--dl:.8s" data-i18n="reel.s6.sub">dsPIC33CH firmware with CIC, IIR and FIR filters,
+              talking to the main CPU over CAN</p>
+          </div>
+
+          <div class="rl-sc" data-d="11">
+            <p class="rl-h rl-a" style="--dl:.1s" data-i18n="reel.s7.h">What I work with</p>
+            <div class="rl-grp"><span class="rl-gl rl-a" style="--dl:0.30s" data-i18n="reel.s7.fw">Firmware</span>
+              <div class="rl-tags"><span class="rl-tag rl-p" style="--dl:0.60s">C</span><span class="rl-tag rl-p"
+                  style="--dl:0.72s">C++</span><span class="rl-tag rl-p" style="--dl:0.84s">STM32</span><span
+                  class="rl-tag rl-p" style="--dl:0.96s">dsPIC33CH</span><span class="rl-tag rl-p"
+                  style="--dl:1.08s">ESP32</span><span class="rl-tag rl-p" style="--dl:1.20s">QNX RTOS</span><span
+                  class="rl-tag rl-p" style="--dl:1.26s">FreeRTOS</span><span class="rl-tag rl-p"
+                  style="--dl:1.32s">Zephyr</span></div>
+            </div>
+            <div class="rl-grp"><span class="rl-gl rl-a" style="--dl:1.00s" data-i18n="reel.s7.bus">Buses and
+                protocols</span>
+              <div class="rl-tags"><span class="rl-tag rl-p" style="--dl:1.44s">CAN</span><span class="rl-tag rl-p"
+                  style="--dl:1.56s">SPI</span><span class="rl-tag rl-p" style="--dl:1.68s">UART</span><span
+                  class="rl-tag rl-p" style="--dl:1.80s">I2C</span><span class="rl-tag rl-p"
+                  style="--dl:1.92s">RS-232</span><span class="rl-tag rl-p" style="--dl:2.00s">OPC UA</span></div>
+            </div>
+            <div class="rl-grp"><span class="rl-gl rl-a" style="--dl:1.50s" data-i18n="reel.s7.hmi">Embedded HMI</span>
+              <div class="rl-tags"><span class="rl-tag rl-p" style="--dl:2.04s">Qt/QML</span><span class="rl-tag rl-p"
+                  style="--dl:2.16s">Qt for MCUs</span><span class="rl-tag rl-p" style="--dl:2.28s">LVGL</span></div>
+            </div>
+            <div class="rl-grp"><span class="rl-gl rl-a" style="--dl:2.20s" data-i18n="reel.s7.ai">Edge AI</span>
+              <div class="rl-tags"><span class="rl-tag rl-p" style="--dl:2.88s">Edge Impulse</span><span
+                  class="rl-tag rl-p" style="--dl:3.00s">STM32Cube.AI</span><span class="rl-tag rl-p"
+                  style="--dl:3.12s">PyTorch</span><span class="rl-tag rl-p" style="--dl:3.24s">TensorFlow</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rl-sc" data-d="8">
+            <p class="rl-h rl-a" style="--dl:.1s" data-i18n="reel.s8.h">Building in the open</p>
+            <ul class="rl-list">
+              <li class="rl-a" style="--dl:.7s" data-i18n="reel.s8.a">YouTube tutorials</li>
+              <li class="rl-a" style="--dl:1.5s" data-i18n="reel.s8.b">GitHub tutorials and projects</li>
+              <li class="rl-a" style="--dl:2.3s" data-i18n="reel.s8.c">Medium step-by-step articles</li>
+            </ul>
+            <p class="rl-mail rl-a" style="--dl:3.4s">github.com/madhawapolkotuwa</p>
+          </div>
+
+        </div>
+        <div class="rl-bar" hidden>
+          <button class="rl-btn" type="button" aria-label="Pause animation">
+            <svg class="i-pause" viewBox="0 0 10 10" aria-hidden="true">
+              <path d="M1.5 1h2.4v8H1.5zM6.1 1h2.4v8H6.1z" />
+            </svg>
+            <svg class="i-play" viewBox="0 0 10 10" aria-hidden="true">
+              <path d="M2 1l7 4-7 4z" />
+            </svg>
+          </button>
+          <div class="rl-segs">
+            <button class="rl-seg" type="button"><i></i></button><button class="rl-seg"
+              type="button"><i></i></button><button class="rl-seg" type="button"><i></i></button><button
+              class="rl-seg" type="button"><i></i></button><button class="rl-seg" type="button"><i></i></button><button
+              class="rl-seg" type="button"><i></i></button><button class="rl-seg" type="button"><i></i></button><button
+              class="rl-seg" type="button"><i></i></button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Key facts -->
+    <div class="container">
+      <ul class="facts" data-reveal>
+        <li><b>7+</b><span data-i18n="facts.years">years in embedded and industrial systems development</span></li>
+        <li><b>8 ch</b><span data-i18n="facts.dsp">real-time signal processing firmware on the dsPIC33CH</span></li>
+        <li><b>24 ch</b><span data-i18n="facts.squid">SQUID detection system, paper co-author (EASSE 2025)</span></li>
+        <li><b>N6</b><span data-i18n="facts.ai">Edge AI prototyping on the STM32N6 (Cortex-M55)</span></li>
+      </ul>
+    </div>
+
+    <!-- ===================== 01 Expertise ===================== -->
+    <section class="section" id="expertise" aria-labelledby="expertise-h">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="num">01</span><span data-i18n="exp.eyebrow">Expertise</span></p>
+          <h2 id="expertise-h" data-i18n="exp.h">Embedded work, from the sensor up</h2>
+          <p class="lead" data-i18n="exp.lead">Most of my work sits close to the hardware: the firmware that samples and
+            filters a signal, the buses that move it between processors, and the interfaces and models built on top.
+          </p>
+        </header>
+        <div class="focus-grid">
+          <article class="focus" data-reveal>
+            <h3 data-i18n="exp.fw.h">Firmware and microcontrollers</h3>
+            <p data-i18n="exp.fw.p">Firmware in C and C++ for the dsPIC33CH, STM32 (F7/N6), ESP32 and SH7760, on bare
+              metal and on RTOS: QNX, FreeRTOS and Zephyr Project.</p>
+          </article>
+          <article class="focus" data-reveal>
+            <h3 data-i18n="exp.dsp.h">Real-time signal processing</h3>
+            <p data-i18n="exp.dsp.p">CIC and FIR filtering and noise averaging for metal detection, from 8-channel MCU
+              firmware to 24-channel data acquisition with DSP.</p>
+          </article>
+          <article class="focus" data-reveal>
+            <h3 data-i18n="exp.bus.h">Buses and communication</h3>
+            <p data-i18n="exp.bus.p">CAN, SPI, UART, I2C and RS-232 between CPUs, sensors and analog front ends;
+              Bluetooth and Wi-Fi on devices; OPC UA, EtherNet/IP, SLMP and MQTT towards PLCs and PCs.</p>
+          </article>
+          <article class="focus" data-reveal>
+            <h3 data-i18n="exp.hmi.h">Embedded HMI</h3>
+            <p data-i18n="exp.hmi.p">Device interfaces with Qt (C++/QML), Qt for MCUs and LVGL on STM32-class hardware.
+            </p>
+          </article>
+          <article class="focus" data-reveal>
+            <h3 data-i18n="exp.ai.h">Edge AI on microcontrollers</h3>
+            <p data-i18n="exp.ai.p">Designing, training and deploying models to the STM32N6 with Edge Impulse,
+              STM32Cube.AI, PyTorch, Keras and TensorFlow.</p>
+          </article>
+          <article class="focus" data-reveal>
+            <h3 data-i18n="exp.std.h">Automotive and regulated systems</h3>
+            <p data-i18n="exp.std.p">Firmware for an in-vehicle hands-free unit developed under the Automotive SPICE process, and 21 CFR Part 11 software for pharmaceutical machinery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 02 Interactive demo ===================== -->
+    <section class="section section-tight chain" id="chain" aria-labelledby="chainH">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="num">02</span><span data-i18n="demo.eyebrow">Interactive demo</span></p>
+          <h2 id="chainH" data-i18n="demo.h">Watch a raw signal get cleaned up</h2>
+          <p class="lead" data-i18n="demo.lead">A live JavaScript model of the signal chain in my dsPIC33CH firmware: a
+            16-bit ADC, an integer CIC decimator, a Q15 windowed-sinc FIR and a Q15 phase rotation. Change any setting
+            and every stage responds immediately.</p>
+        </header>
+
+        <div class="flow" data-reveal>
+          <div class="blk"><b>1 · ADC</b><span id="sc-b1"></span></div>
+          <div class="blk"><b data-i18n="demo.b2">2 · CIC decimator</b><span id="sc-b2"></span></div>
+          <div class="blk"><b data-i18n="demo.b3">3 · FIR filter</b><span id="sc-b3"></span></div>
+          <div class="blk"><b data-i18n="demo.b4">4 · Phase shift</b><span id="sc-b4"></span></div>
+        </div>
+
+        <div class="main">
+          <div class="panel" id="sc-panel"></div>
+          <div class="stack">
+            <div class="card">
+              <h3 data-i18n="demo.c1">1 · ADC output</h3>
+              <div class="info" id="sc-i1"></div>
+              <canvas id="sc-c1"></canvas>
+              <div class="leg"><i class="ka"></i>HX<i class="kb"></i>HY</div>
+            </div>
+            <div class="card">
+              <h3 data-i18n="demo.c2">2 · CIC output (+ digital gain)</h3>
+              <div class="info" id="sc-i2"></div>
+              <canvas id="sc-c2"></canvas>
+              <div class="leg" data-i18n="demo.l2"><i class="ka"></i>HX<i class="kb"></i>HY<i class="kg"></i>ADC HX
+                (ghost)</div>
+            </div>
+            <div class="card">
+              <h3 data-i18n="demo.c3">3 · FIR output</h3>
+              <div class="info" id="sc-i3"></div>
+              <div class="row">
+                <div class="pl"><canvas id="sc-c3"></canvas></div>
+                <div class="rs"><canvas id="sc-cr"></canvas></div>
+              </div>
+              <div class="leg" data-i18n="demo.l3"><i class="ka"></i>HX<i class="kb"></i>HY<i class="kg"></i>CIC HX
+                (ghost) &nbsp;|&nbsp; right: |H(f)| in dB, dashed line = input frequency</div>
+            </div>
+            <div class="card">
+              <h3 data-i18n="demo.c4">4 · Phase-shifted output</h3>
+              <div class="info" id="sc-i4"></div>
+              <canvas id="sc-c4"></canvas>
+              <div class="leg" data-i18n="demo.l4"><i class="ka"></i>X′<i class="kb"></i>Y′<i class="kg"></i>FIR HX
+                (ghost, before rotation)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 03 Projects ===================== -->
+    <section class="section" id="projects" aria-labelledby="projects-h">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="num">03</span><span data-i18n="proj.eyebrow">Projects</span></p>
+          <h2 id="projects-h" data-i18n="proj.h">Selected embedded projects</h2>
+          <p class="lead" data-i18n="proj.lead">Professional projects from my work history, with firmware and
+            hardware-related work first.</p>
+        </header>
+
+        <div class="proj-grid">
+          <!-- Edge AI -->
+          <article class="proj proj-wide" data-reveal>
+            <p class="proj-meta"><time data-i18n="p1.when">Jul 2026 – present</time><span
+                data-i18n="p1.where">Nikka Densok · Development Dept. (research)</span></p>
+            <h3 data-i18n="p1.h">Edge AI layer for a food-inspection metal detector</h3>
+            <p data-i18n="p1.p">Adding an Edge AI layer on the STM32N6570-DK to an existing metal detector, to improve
+              contaminant classification and reduce false rejects without changing the signal chain or the front-end
+              hardware.</p>
+            <ul class="pts">
+              <li data-i18n="p1.a">Develop and evaluate models: pre-trained models from stm32ai-modelzoo, training with Edge Impulse, and deployment to the STM32N6 with STM32Cube.AI.</li>
+              <li data-i18n="p1.b">Testing an approach that turns Lissajous waveforms from the filtered detection signal into images and uses a CNN to tell metal contaminants from the product (food) signal, compared with YOLO- and audio-classification-based approaches.</li>
+              <li data-i18n="p1.c">Evaluate which input data and datasets work best, and feed the findings back to the data collection and labeling members.</li>
+              <li data-i18n="p1.d">Built the workflow from dataset evaluation through training to STM32N6 deployment (evaluation ongoing). Earlier STM32N6 prototypes (face recognition, YOLO, audio classification) made for a fast start.</li>
+            </ul>
+            <p class="role" data-i18n="p1.role">Team of 6 · AI model development and evaluation</p>
+            <ul class="tags">
+              <li>STM32N6570 (Cortex-M55)</li><li>C / C++</li><li>Python</li><li>PyTorch</li><li>ONNX</li><li>Edge Impulse</li><li>STM32Cube.AI</li><li>stm32ai-modelzoo</li>
+            </ul>
+          </article>
+
+          <!-- STM32F7 -->
+          <article class="proj" data-reveal>
+            <p class="proj-meta"><time data-i18n="p3.when">Jan 2026 – Jun 2026</time><span
+                data-i18n="p3.where">Nikka Densok · Development Dept.</span></p>
+            <h3 data-i18n="p3.h">Main and display CPUs: Renesas to STM32F7</h3>
+            <p data-i18n="p3.p">Moved the main and display CPUs of existing and new metal detectors from Renesas (R5F72867N100FA) to the STM32F7.</p>
+            <ul class="pts">
+              <li data-i18n="p3.a">Analyzed the existing C code and ported it to the STM32F7.</li>
+              <li data-i18n="p3.b">Designed the task structure on FreeRTOS.</li>
+              <li data-i18n="p3.c">Implemented CAN, SPI and UART communication.</li>
+              <li data-i18n="p3.d">Built the display UI foundation with Qt for MCUs (C++/QML).</li>
+              <li data-i18n="p3.e">Built the FreeRTOS and Qt for MCUs platform alone; other members now develop features on it while I handle verification.</li>
+            </ul>
+            <p class="role" data-i18n="p3.role">Sole developer (platform)</p>
+            <ul class="tags">
+              <li>C / C++</li><li>STM32F7</li><li>FreeRTOS</li><li>Qt for MCUs</li><li>CAN</li><li>SPI</li><li>UART</li>
+            </ul>
+          </article>
+
+          <!-- dsPIC -->
+          <article class="proj" data-reveal>
+            <p class="proj-meta"><time data-i18n="p2.when">Dec 2021 – Jun 2022, Jul 2025 – Jan 2026</time><span
+                data-i18n="p2.where">Nikka Densok · Development Dept.</span></p>
+            <h3 data-i18n="p2.h">8-channel signal processing firmware</h3>
+            <p data-i18n="p2.p">A new industrial metal detector: firmware for the signal processing CPU (dsPIC33CH), which digitally processes the detection coil signal and sends it to the main CPU. SPI to the external ADC, CAN to the main CPU.</p>
+            <ul class="pts">
+              <li data-i18n="p2.a">Designed and implemented the 8-channel signal processing firmware in C, with some assembly.</li>
+              <li data-i18n="p2.b">Designed the signal chain: CIC decimation, IIR DC removal, FIR band-pass filter, phase correction and fixed-point gain.</li>
+              <li data-i18n="p2.c">Implemented bidirectional CAN communication with the main CPU and the automatic sensitivity setting.</li>
+              <li data-i18n="p2.d">Built a PC test tool with ImGui/SDL3 to check waveforms and verify the filtering over USB-CAN.</li>
+              <li data-i18n="p2.e">Removing DC and drift by filtering eliminated the signal settling wait after power-up or gain changes, and the automatic setting now finishes in one product pass in most cases.</li>
+            </ul>
+            <p class="role" data-i18n="p2.role">Sole developer of the signal processing part · team of 6</p>
+            <ul class="tags">
+              <li>C</li><li>Assembly</li><li>dsPIC33CH</li><li>CIC / IIR / FIR</li><li>CAN</li><li>SPI</li><li>ImGui / SDL3</li>
+            </ul>
+          </article>
+
+          <!-- SQUID -->
+          <article class="proj proj-wide" data-reveal>
+            <p class="proj-meta"><time data-i18n="p4.when">Jun 2022 – Apr 2024</time><span
+                data-i18n="p4.where">Nikka Densok · joint research with Toyohashi University of Technology</span></p>
+            <h3 data-i18n="p4.h">24-channel SQUID detector for metal contamination</h3>
+            <p data-i18n="p4.p">A high-precision detector for metallic contaminants using superconducting sensors (HTS
+              SQUIDs). The first model was exhibited at Battery Japan 2023 and the second generation at Battery Japan
+              2025.</p>
+            <ul class="pts">
+              <li data-i18n="p4.a">Built the 24-channel data acquisition software (C++/MFC, PCIe DAQ) with a real-time
+                oscilloscope view and machine control.</li>
+              <li data-i18n="p4.b">Designed real-time digital signal processing (CIC/FIR) on the PC.</li>
+              <li data-i18n="p4.c">Created SCC, a custom RS-232 serial protocol that controls and tunes the SQUID
+                sensors through a PCI-1000.</li>
+              <li data-i18n="p4.d">Developed the auto-bias algorithm for the 8 Josephson-junction sensors.</li>
+              <li data-i18n="p4.e">Cut data processing time by optimizing the 24-channel processing, and automated the bias tuning of the 8 SQUID sensors to reduce setup work.</li>
+              <li data-i18n="p4.f">Co-author of the paper on this system, presented at EASSE 2025 (March 2025, Yilan, Taiwan) and published in July 2026.</li>
+            </ul>
+            <p class="role" data-i18n="p4.role">Sole software developer · team of 6</p>
+            <ul class="tags">
+              <li>C++</li><li>MFC</li><li>CIC / FIR</li><li>RS-232</li><li>PCIe DAQ</li><li>SQL Server</li>
+            </ul>
+            <p class="proj-link"><a
+                href="https://www.researchgate.net/publication/410972363_Prototype_System_for_Metallic_Inspection_using_HTS_SQUIDs"
+                rel="noopener" data-i18n="p4.link">Read the paper on ResearchGate</a></p>
+          </article>
+
+          <!-- Mazda -->
+          <article class="proj" data-reveal>
+            <p class="proj-meta"><time data-i18n="p5.when">Mar 2020 – Nov 2020</time><span
+                data-i18n="p5.where">Outsourcing Technology · Development Dept.</span></p>
+            <h3 data-i18n="p5.h">Mazda HFT: firmware update for a Bluetooth chip change</h3>
+            <p data-i18n="p5.p">The Bluetooth chip of the Mazda in-vehicle hands-free unit (HFT) reached end of life and was replaced (BC41B143A06 → CSR8311A12, Bluetooth 2.1 → 4.2). The design assets were reused, and only the Bluetooth device control part of the software was changed.</p>
+            <ul class="pts">
+              <li data-i18n="p5.a">Analyzed the existing C source code and identified the changes needed in the Bluetooth control part.</li>
+              <li data-i18n="p5.b">Set up the development environment with QNX Momentics (QNX Neutrino RTOS, SH7760).</li>
+              <li data-i18n="p5.c">Modified, debugged and tested the Bluetooth control firmware for the new chip, following the Automotive SPICE software engineering process.</li>
+            </ul>
+            <p class="role" data-i18n="p5.role">Software team of 5 · firmware changes, debugging and testing</p>
+            <ul class="tags">
+              <li>C</li><li>QNX RTOS</li><li>SH7760 (SH-4)</li><li>QNX Momentics</li><li>Bluetooth 4.2</li><li>SQLite3</li><li>Automotive SPICE</li>
+            </ul>
+          </article>
+
+          <!-- ESP32 -->
+          <article class="proj" data-reveal>
+            <p class="proj-meta"><time data-i18n="p6.when">Aug 2019 – Feb 2020</time><span
+                data-i18n="p6.where">Outsourcing Technology · Development Dept.</span></p>
+            <h3 data-i18n="p6.h">ESP32 smart home lighting</h3>
+            <p data-i18n="p6.p">A smart lighting system with Wi-Fi and Bluetooth connectivity and infrared occupancy
+              detection for automated control.</p>
+            <ul class="pts">
+              <li data-i18n="p6.a">Designed the ESP32 firmware for light control and Wi-Fi/Bluetooth communication.</li>
+              <li data-i18n="p6.b">Added IR sensor-based automation and ran environmental and network stability tests.
+              </li>
+              <li data-i18n="p6.c">Worked with the team on mobile app compatibility.</li>
+            </ul>
+            <p class="role" data-i18n="p6.role">Team of 3</p>
+            <ul class="tags">
+              <li>C</li><li>ESP32</li><li>Wi-Fi</li><li>Bluetooth</li><li data-i18n="p6.tag">IR sensor</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- De-emphasized: PC, web and production work -->
+        <div class="other" data-reveal>
+          <h3 data-i18n="other.h">Also: industrial PC and web software</h3>
+          <p class="other-lead" data-i18n="other.lead">Alongside embedded work, I build the PC- and web-side software
+            that runs and monitors the machines.</p>
+          <dl>
+            <dt data-i18n="other.cfr.t">21 CFR Part 11 control software <small>May 2024 – Jun 2025</small></dt>
+            <dd data-i18n="other.cfr.d">FDA-compliant machine control software for the NTX Series in C# (.NET 8/WPF):
+              HMI design, SQL Server batch and recipe data, LDAP authentication, and real-time PC–PLC communication
+              over OPC UA and EtherNet/IP. It enabled entry into the pharmaceutical market.</dd>
+            <dt data-i18n="other.viewer.t">Encrypted machine-data viewer</dt>
+            <dd data-i18n="other.viewer.d">A C# Windows Forms tool that decrypts and filters machine data and exports
+              PDFs with electronic signatures.</dd>
+            <dt data-i18n="other.web.t">In-house web tools</dt>
+            <dd data-i18n="other.web.d">An LDAP user and group manager, and a real-time monitor and controller for
+              Mitsubishi PLCs over SLMP. Both built as sole developer with ASP.NET Core (SignalR) and React +
+              TypeScript.</dd>
+            <dt data-i18n="other.yazaki.t">Equipment programming and quality control <small>Dec 2020 – Oct 2021</small></dt>
+            <dd data-i18n="other.yazaki.d">Core stranding machine programs, PLC panel maintenance and fault correction,
+              and product changeovers to standard, for automotive wire production at Yazaki Parts.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 04 Experience ===================== -->
+    <section class="section band-light" id="experience" aria-labelledby="experience-h">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="num">04</span><span data-i18n="career.eyebrow">Experience</span></p>
+          <h2 id="experience-h" data-i18n="career.h">Work history</h2>
+        </header>
+        <ol class="timeline">
+          <li data-reveal="left">
+            <p class="when" data-i18n="c1.when">Dec 2021 – present</p>
+            <div>
+              <h3 data-i18n="c1.h">Nikka Densok Co., Ltd.</h3>
+              <p class="pos" data-i18n="c1.pos">System Development Engineer · Development Department</p>
+              <p data-i18n="c1.p">Firmware, real-time signal processing and machine control software for industrial
+                metal detectors, including the dsPIC33CH signal processor, the STM32F7 migration and the 24-channel
+                SQUID system. Edge AI research on the STM32N6 since 2026.</p>
+            </div>
+          </li>
+          <li data-reveal="left">
+            <p class="when" data-i18n="c2.when">Dec 2020 – Oct 2021</p>
+            <div>
+              <h3 data-i18n="c2.h">Yazaki Parts Co., Ltd. (Susono)</h3>
+              <p class="pos" data-i18n="c2.pos">Equipment Programming and Quality Control (contract) · Conductor team</p>
+              <p data-i18n="c2.p">Programs for the core stranding machines that make wire for automotive engines and
+                airbags, PLC panel maintenance, and product quality to standard.</p>
+            </div>
+          </li>
+          <li data-reveal="left">
+            <p class="when" data-i18n="c3.when">Aug 2019 – Nov 2020</p>
+            <div>
+              <h3 data-i18n="c3.h">Outsourcing Technology Co., Ltd.</h3>
+              <p class="pos" data-i18n="c3.pos">Embedded System Development Engineer · Development Department</p>
+              <p data-i18n="c3.p">Automotive Bluetooth firmware on QNX RTOS and the SH7760, and ESP32 smart lighting
+                firmware. My start in Japan.</p>
+            </div>
+          </li>
+          <li data-reveal="left">
+            <p class="when" data-i18n="c4.when">2014 – 2019</p>
+            <div>
+              <h3 data-i18n="c4.h">University of Peradeniya, Sri Lanka</h3>
+              <p class="pos" data-i18n="c4.pos">Faculty of Engineering · Electrical and Electronic Engineering</p>
+              <p data-i18n="c4.p">Internships as an electronics engineer at Biomedical Engineering Services (2016) and as
+                an electrical engineer at the Ceylon Electricity Board (2017).</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 05 Skills ===================== -->
+    <section class="section" id="skills" aria-labelledby="skills-h">
+      <div class="container skills-wrap">
+        <div>
+          <header class="section-head" data-reveal>
+            <p class="eyebrow"><span class="num">05</span><span data-i18n="skills.eyebrow">Skills</span></p>
+            <h2 id="skills-h" data-i18n="skills.h">Technical toolbox</h2>
+          </header>
+          <dl class="skills" data-reveal>
+            <div>
+              <dt data-i18n="sk.lang">Programming</dt>
+              <dd><ul class="tags"><li>C</li><li>C++</li><li>C#</li><li>Python</li></ul></dd>
+            </div>
+            <div>
+              <dt data-i18n="sk.mcu">Microcontrollers</dt>
+              <dd><ul class="tags"><li>dsPIC33CH</li><li>STM32 (F7 / N6)</li><li>ESP32</li><li>SH7760</li></ul></dd>
+            </div>
+            <div>
+              <dt data-i18n="sk.os">RTOS and OS</dt>
+              <dd><ul class="tags"><li>QNX RTOS</li><li>FreeRTOS</li><li>Zephyr Project</li><li>Linux</li>
+                  <li>Windows</li></ul></dd>
+            </div>
+            <div>
+              <dt data-i18n="sk.dsp">Signal processing</dt>
+              <dd><ul class="tags"><li>CIC / FIR</li><li data-i18n="sk.dsp.avg">Noise averaging</li>
+                  <li data-i18n="sk.dsp.daq">Multi-channel DAQ</li></ul></dd>
+            </div>
+            <div>
+              <dt data-i18n="sk.bus">Interfaces and protocols</dt>
+              <dd><ul class="tags"><li>CAN</li><li>SPI</li><li>UART</li><li>I2C</li><li>RS-232</li><li>MQTT</li>
+                  <li>OPC UA</li><li>EtherNet/IP</li><li>SLMP</li></ul></dd>
+            </div>
+            <div>
+              <dt data-i18n="sk.hmi">Embedded HMI</dt>
+              <dd><ul class="tags"><li>Qt (C++/QML)</li><li>Qt for MCUs</li><li>LVGL</li></ul></dd>
+            </div>
+            <div>
+              <dt data-i18n="sk.ai">Edge AI</dt>
+              <dd><ul class="tags"><li>Edge Impulse</li><li>STM32Cube.AI</li><li>PyTorch</li><li>TensorFlow</li>
+                  <li>Keras</li><li>ONNX</li></ul></dd>
+            </div>
+            <div>
+              <dt data-i18n="sk.pc">PC and web</dt>
+              <dd><ul class="tags tags-quiet"><li>.NET 8 / WPF</li><li>Windows Forms</li><li>MFC</li><li>SDL3</li>
+                  <li>ASP.NET Core</li><li>SignalR</li><li>React</li><li>TypeScript</li><li>SQL Server</li><li>LDAP</li>
+                </ul></dd>
+            </div>
+            <div>
+              <dt data-i18n="sk.proc">Process and tools</dt>
+              <dd><ul class="tags tags-quiet"><li>Automotive SPICE</li><li data-i18n="sk.proc.wf">Waterfall</li>
+                  <li>Git</li><li>Mantis</li><li>Claude Code</li></ul></dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="creds" aria-label="Credentials" data-i18n-attr="aria-label:a11y.creds">
+          <div class="cred" data-reveal>
+            <h3 data-i18n="cred.pub.h">Publication</h3>
+            <p><a href="https://www.researchgate.net/publication/410972363_Prototype_System_for_Metallic_Inspection_using_HTS_SQUIDs"
+                rel="noopener">Prototype System for Metallic Inspection using HTS SQUIDs</a></p>
+            <p class="small" data-i18n="cred.pub.p">Co-author. I designed and developed the system&#39;s PC control software in C++, including the digital signal processing.</p>
+          </div>
+          <div class="cred" data-reveal>
+            <h3 data-i18n="cred.courses.h">Recent courses</h3>
+            <ul class="cred-list">
+              <li><a href="https://coursera.org/share/615cb190abb0f9653605117f3771f7f1" rel="noopener">Edge AI for
+                  Microcontrollers</a><small data-i18n="cred.c1">Edge Impulse · Aug 2026</small></li>
+              <li><a href="https://coursera.org/share/63cec64a6204a0f1ab5233a191489f51" rel="noopener">Arm Cortex-M
+                  Architecture and Software Development</a><small data-i18n="cred.c2">Arm · Sep 2026</small></li>
+              <li><a href="https://coursera.org/share/37b23313bfdf07fc354fafe176be5ab9" rel="noopener">IBM Machine
+                  Learning</a><small data-i18n="cred.c3">IBM · Oct 2026</small></li>
+            </ul>
+          </div>
+          <div class="cred" data-reveal>
+            <h3 data-i18n="cred.lang.h">Languages</h3>
+            <ul class="cred-list">
+              <li><span data-i18n="cred.en">English</span><small>TOEIC 780</small></li>
+              <li><span data-i18n="cred.ja">Japanese</span><small>JLPT N2</small></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== 06 Open source ===================== -->
+    <section class="section" id="open" aria-labelledby="open-h">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="num">06</span><span data-i18n="open.eyebrow">Open source and writing</span></p>
+          <h2 id="open-h" data-i18n="open.h">Watch it, read it, fork it</h2>
+          <p class="lead" data-i18n="open.lead">The projects above are the day job. These are what I build in the open:
+            tutorial videos, step-by-step articles and the code behind them.</p>
+        </header>
+
+        <h3 class="sub" data-reveal data-i18n="open.yt">On YouTube</h3>
+        <div class="vids">
+          <article class="vf" data-reveal>
+            <a class="thumb" href="https://youtube.com/playlist?list=PLIvrmKOVsPDEGTTmWruIiLE4WHCQ8o2UZ"
+              aria-label="Watch: Linux driver development with Raspberry Pi"
+              data-i18n-attr="aria-label:v0.aria">
+              <img src="https://img.youtube.com/vi/ST6lB8ytGTI/hqdefault.jpg" alt="" loading="lazy" />
+            </a>
+            <h4><a href="https://youtube.com/playlist?list=PLIvrmKOVsPDEGTTmWruIiLE4WHCQ8o2UZ"
+                data-i18n="v0.h">Linux driver development with Raspberry Pi</a></h4>
+            <p><span data-i18n="v0.p">A full tutorial series that builds a practical foundation in Linux kernel driver
+                development, step by step, from the basics to a real implementation.</span>
+              <a href="https://github.com/madhawapolkotuwa/linux_driver_development_with_raspberrypi"
+                data-i18n="code">Code</a></p>
+          </article>
+          <div class="vsm">
+            <article class="v" data-reveal>
+              <a class="thumb" href="https://www.youtube.com/watch?v=wFreyt5SzUY"
+                aria-label="Watch: Arduino bare-metal programming with C, no IDE"
+                data-i18n-attr="aria-label:v1.aria"><img src="https://img.youtube.com/vi/wFreyt5SzUY/hqdefault.jpg"
+                  alt="" loading="lazy" /></a>
+              <h4><a href="https://www.youtube.com/watch?v=wFreyt5SzUY" data-i18n="v1.h">Arduino bare-metal programming
+                  with C, no IDE</a></h4>
+              <p><span data-i18n="v1.p">Program the Uno’s ATmega328P at the register level, with no Arduino IDE and no
+                  core library.</span>
+                <a href="https://github.com/madhawapolkotuwa/atmega328p-bare-metal-tutorial-series"
+                  data-i18n="code">Code</a></p>
+            </article>
+            <article class="v" data-reveal>
+              <a class="thumb" href="https://www.youtube.com/watch?v=YhruBSZY0TM"
+                aria-label="Watch: STM32F7 SDRAM: FMC setup, timing and a live memory test"
+                data-i18n-attr="aria-label:v2.aria"><img src="https://img.youtube.com/vi/YhruBSZY0TM/hqdefault.jpg"
+                  alt="" loading="lazy" /></a>
+              <h4><a href="https://www.youtube.com/watch?v=YhruBSZY0TM" data-i18n="v2.h">STM32F7 SDRAM: FMC setup,
+                  timing and a live memory test</a></h4>
+              <p><span data-i18n="v2.p">From a bare MCU to a working read and write test of external SDRAM.</span>
+                <a href="https://github.com/madhawapolkotuwa/stm32f7_sdram_test" data-i18n="code">Code</a></p>
+            </article>
+            <article class="v" data-reveal>
+              <a class="thumb" href="https://www.youtube.com/watch?v=cdcLoYO5OAY"
+                aria-label="Watch: Synchronization primitives in FreeRTOS"
+                data-i18n-attr="aria-label:v3.aria"><img src="https://img.youtube.com/vi/cdcLoYO5OAY/hqdefault.jpg"
+                  alt="" loading="lazy" /></a>
+              <h4><a href="https://www.youtube.com/watch?v=cdcLoYO5OAY" data-i18n="v3.h">Synchronization primitives in
+                  FreeRTOS</a></h4>
+              <p><span data-i18n="v3.p">A video series on STM32.</span>
+                <a href="https://github.com/madhawapolkotuwa/Synchronization_Primitives_in_FreeRTOS"
+                  data-i18n="code">Code</a></p>
+            </article>
+            <article class="v" data-reveal>
+              <a class="thumb" href="https://www.youtube.com/watch?v=jWX_qbHWTpA&amp;t=11s"
+                aria-label="Watch: RTOS synchronization with Zephyr"
+                data-i18n-attr="aria-label:v7.aria"><img src="https://img.youtube.com/vi/jWX_qbHWTpA/hqdefault.jpg"
+                  alt="" loading="lazy" /></a>
+              <h4><a href="https://www.youtube.com/watch?v=jWX_qbHWTpA&amp;t=11s" data-i18n="v7.h">RTOS synchronization
+                  with Zephyr</a></h4>
+              <p><span data-i18n="v7.p">A video series on RTOS synchronization primitives with the Zephyr Project,
+                  starting from the introduction.</span>
+                <a href="https://github.com/madhawapolkotuwa/RTOS_Synchronization_primitives_with_zephyr"
+                  data-i18n="code">Code</a></p>
+            </article>
+            <article class="v" data-reveal>
+              <a class="thumb" href="https://www.youtube.com/watch?v=7Y5nrDg19DA"
+                aria-label="Watch: DrinksBar, a Qt for MCUs drink ordering system"
+                data-i18n-attr="aria-label:v4.aria"><img src="https://img.youtube.com/vi/7Y5nrDg19DA/hqdefault.jpg"
+                  alt="" loading="lazy" /></a>
+              <h4><a href="https://www.youtube.com/watch?v=7Y5nrDg19DA" data-i18n="v4.h">DrinksBar: a Qt for MCUs drink
+                  ordering system</a></h4>
+              <p><span data-i18n="v4.p">An embedded application built with Qt for MCUs, running on the STM32F769
+                  Discovery board.</span>
+                <a href="https://github.com/madhawapolkotuwa/DrinksBar_Qt_for_MCU" data-i18n="code">Code</a></p>
+            </article>
+            <article class="v" data-reveal>
+              <a class="thumb" href="https://www.youtube.com/watch?v=xXNj7RcpGss"
+                aria-label="Watch: A custom e-bike dashboard on Raspberry Pi"
+                data-i18n-attr="aria-label:v5.aria"><img src="https://img.youtube.com/vi/xXNj7RcpGss/hqdefault.jpg"
+                  alt="" loading="lazy" /></a>
+              <h4><a href="https://www.youtube.com/watch?v=xXNj7RcpGss" data-i18n="v5.h">A custom e-bike dashboard on
+                  Raspberry Pi</a></h4>
+              <p data-i18n="v5.p">Built with LVGL and SquareLine Studio.</p>
+            </article>
+            <article class="v" data-reveal>
+              <a class="thumb" href="https://www.youtube.com/watch?v=829KXcbLowE"
+                aria-label="Watch: A real-time oscilloscope with SDL3 and Dear ImGui"
+                data-i18n-attr="aria-label:v6.aria"><img src="https://img.youtube.com/vi/829KXcbLowE/hqdefault.jpg"
+                  alt="" loading="lazy" /></a>
+              <h4><a href="https://www.youtube.com/watch?v=829KXcbLowE" data-i18n="v6.h">A real-time oscilloscope with
+                  SDL3 and Dear ImGui</a></h4>
+              <p><span data-i18n="v6.p">A simple, efficient desktop oscilloscope, written in C++.</span>
+                <a href="https://github.com/madhawapolkotuwa/Oscilloscope_Demo_with_SDL3" data-i18n="code">Code</a></p>
+            </article>
+          </div>
+          <a class="big" href="https://www.youtube.com/@MP-Coding/videos" data-i18n="open.allvids">See every video on
+            the MP Coding channel</a>
+        </div>
+
+        <h3 class="sub" data-reveal data-i18n="open.gh">On GitHub</h3>
+        <ul class="repos">
+          <li data-reveal="left"><a href="https://github.com/madhawapolkotuwa/linux_driver_development_with_raspberrypi"><span
+                class="rn">linux_driver_development_with_raspberrypi</span><span class="rd" data-i18n="r1.d">Linux
+                kernel driver development for embedded systems, step by step, on a Raspberry Pi.</span><span class="rm">C</span></a></li>
+          <li data-reveal="left"><a href="https://github.com/madhawapolkotuwa/RTOS_Synchronization_primitives_with_zephyr"><span
+                class="rn">RTOS_Synchronization_primitives_with_zephyr</span><span class="rd" data-i18n="r6.d">RTOS
+                synchronization primitives with the Zephyr Project.</span><span class="rm">Zephyr</span></a></li>
+          <li data-reveal="left"><a href="https://github.com/madhawapolkotuwa/stm32f429_disco_lvgl"><span
+                class="rn">stm32f429_disco_lvgl</span><span class="rd" data-i18n="r2.d">A custom LVGL interface on the
+                STM32F429 with SquareLine Studio.</span><span class="rm">C</span></a></li>
+          <li data-reveal="left"><a href="https://github.com/madhawapolkotuwa/Oscilloscope_Demo_with_SDL3"><span
+                class="rn">Oscilloscope_Demo_with_SDL3</span><span class="rd" data-i18n="r3.d">A real-time oscilloscope
+                with SDL and Dear ImGui.</span><span class="rm">C++</span></a></li>
+          <li data-reveal="left"><a href="https://github.com/madhawapolkotuwa/QtWithVSCode_LoginForm"><span
+                class="rn">QtWithVSCode_LoginForm</span><span class="rd" data-i18n="r4.d">Build a Qt application using
+                Visual Studio Code.</span><span class="rm">C++</span></a></li>
+          <li data-reveal="left"><a href="https://github.com/madhawapolkotuwa/WPFPaginationDemo"><span
+                class="rn">WPFPaginationDemo</span><span class="rd" data-i18n="r5.d">A custom pagination control for WPF
+                applications.</span><span class="rm">C#</span></a></li>
+        </ul>
+        <a class="big" href="https://github.com/madhawapolkotuwa?tab=repositories" data-i18n="open.allrepos">Browse all
+          repositories</a>
+
+        <h3 class="sub" data-reveal data-i18n="open.md">On Medium</h3>
+        <div class="med" data-reveal>
+          <p data-i18n="open.mdp">Step-by-step articles on embedded systems, low-level programming and the lessons from
+            real projects.</p>
+          <!-- To feature articles, add a list here, for example:
+               <ul class="cred-list"><li><a href="ARTICLE-URL">Article title</a><small>One-line summary</small></li></ul>
+               and add Japanese text for any new data-i18n keys in assets/js/translations.js. -->
+          <a class="big" href="https://medium.com/@madhawapolkotuwa" data-i18n="open.mdlink">Read the articles on
+            Medium</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 07 Links ===================== -->
+    <section class="section links-section" id="links" aria-labelledby="links-h">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="num">07</span><span data-i18n="links.eyebrow">Links</span></p>
+          <h2 id="links-h" data-i18n="links.h">Explore my work</h2>
+        </header>
+        <ul class="link-cards">
+          <li data-reveal>
+            <a href="https://github.com/madhawapolkotuwa" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github" /></svg>
+              <b>GitHub</b><span class="handle">madhawapolkotuwa</span>
+              <small data-i18n="links.gh.d">Firmware tutorials, embedded demos and tools</small>
+            </a>
+          </li>
+          <li data-reveal>
+            <a href="https://www.youtube.com/@MP-Coding" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-youtube" /></svg>
+              <b>YouTube</b><span class="handle">@MP-Coding</span>
+              <small data-i18n="links.yt.d">Video tutorials on STM32, RTOS, Linux drivers and HMI</small>
+            </a>
+          </li>
+          <li data-reveal>
+            <a href="https://medium.com/@madhawapolkotuwa" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-medium" /></svg>
+              <b>Medium</b><span class="handle">@madhawapolkotuwa</span>
+              <small data-i18n="links.md.d">Step-by-step technical articles</small>
+            </a>
+          </li>
+          <li data-reveal>
+            <a href="https://www.linkedin.com/in/madhawa-polkotuwa/" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin" /></svg>
+              <b>LinkedIn</b><span class="handle">madhawa-polkotuwa</span>
+              <small data-i18n="links.li.d">Professional profile</small>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.a">© 2026 Madhawa Polkotuwa · MP Coding</span>
+      <a href="#top" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 16 16">
+      <path fill="currentColor"
+        d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.16.73.72.82 1.13.16.45.68 1.34 2.44.83 0 .55.01 1.07.01 1.21 0 .21-.15.46-.55.38A8.012 8.012 0 0 1 0 8c0-4.42 3.58-8 8-8Z" />
+    </symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.516 0-9.387.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.871.507 9.387.507 9.387.507s7.517 0 9.387-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+    </symbol>
+    <symbol id="i-medium" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42zM24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75c.66 0 1.19 2.58 1.19 5.75z" />
+    </symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+    </symbol>
+  </svg>
+</body>
+
+</html>
